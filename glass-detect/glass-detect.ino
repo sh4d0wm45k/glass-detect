@@ -91,7 +91,7 @@ void setup() {
 void loop() {
 	Serial.println("Scanning...");
 
-	BLEScanResults* results = pBLEScan->start(SCAN_TIME, false);
+	pBLEScan->start(SCAN_TIME, false);
 
 	if (foundGlasses) {
 		flashLEDNTimes(4, 500);
